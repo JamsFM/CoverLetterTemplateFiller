@@ -348,7 +348,7 @@ def fill_template(
 
     _, app_config = load_config()
     try:
-        document = Document(source)
+        document = Document(str(source))
     except (PackageNotFoundError, InvalidXmlError, zipfile.BadZipFile) as error:
         raise ValueError(f"Template is not a valid DOCX document: {source}") from error
     set_document_properties(document, app_config)
@@ -378,7 +378,7 @@ def fill_template(
 
     apply_body_format(body, app_config.font_name, app_config.font_size)
     destination.parent.mkdir(parents=True, exist_ok=True)
-    document.save(destination)
+    document.save(str(destination))
     logger.info("Saved filled cover letter: %s", destination)
     return destination
 
