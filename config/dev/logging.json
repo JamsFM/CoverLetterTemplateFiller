@@ -17,8 +17,8 @@
 			"class": "logging.handlers.TimedRotatingFileHandler",
 			"formatter": "simple",
 			"level": "DEBUG",
-			"encoding": "UTF-8",
-			"filename": "E:/Dev/logs/CoverLetterTemplateFiller/CLTemplateFiller.log",
+			"encoding": "utf-8",
+			"filename": "CLTemplateFiller.log",
 			"when": "D",
 			"backupCount": 14
 		}

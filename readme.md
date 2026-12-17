@@ -9,9 +9,37 @@
 
 ---
 
-### To Run:
+### Setup
 
-    shell/CLTemplateFiller_run.bat
+Run the setup script once from the repository root:
+
+```bat
+orchestrator\CLTemplateFiller_deploy.bat
+```
+
+It installs `uv` with `winget` if needed, then runs `uv sync` to create the project environment and install dependencies from `pyproject.toml` and `uv.lock`. If `uv` is already installed, it only syncs the project.
+
+### To Run
+
+```bat
+orchestrator\CLTemplateFiller_run.bat --role "Software Engineer" --company "Example Co" --no-healthcare
+```
+
+Or invoke the script directly through uv:
+
+```powershell
+uv run python src\CoverLetterTemplateFiller.py --role "Software Engineer" --company "Example Co" --no-healthcare
+```
+
+Use `--pdf` to generate a PDF with LibreOffice/Soffice:
+
+```bat
+orchestrator\CLTemplateFiller_run.bat --role "Software Engineer" --company "Example Co" --no-healthcare --pdf
+```
+
+Run `uv run python src\CoverLetterTemplateFiller.py --help` for all options. The template defaults to `In\Mare_James_CL_Template.docx` and generated files default to `Out\`.
+
+Paths, document metadata, template defaults, formatting, logging, and LibreOffice conversion settings can be changed in `config/dev/CLTemplateFiller.ini`. Command-line `--template`, `--output`, and `--final-dir` options take precedence for the relevant paths.
 
 ### Description:
 This script will fill a Cover Letter Template with user given input parameters

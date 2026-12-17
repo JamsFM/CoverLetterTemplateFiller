@@ -3,6 +3,9 @@
 !.idea/*.iml
 !.idea/highlightedFiles.xml
 !/*.iml
+/.venv/
+__pycache__/
+*.py[cod]
 /test-data/*
 !/test-data/*_Original
 !/In/*

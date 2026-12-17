@@ -1,0 +1,4 @@
+2026-12-16 23:33:57,913 INFO src.CoverLetterTemplateFiller - Prepared template values: role='Python Developer', company='Example Co', healthcare=True
+2026-12-16 23:33:57,927 INFO src.CoverLetterTemplateFiller - Saved filled cover letter: C:\Users\jams_\AppData\Local\Temp\tmpep9tmhhl\filled.docx
+2026-12-16 23:42:46,929 INFO src.CoverLetterTemplateFiller - Prepared template values: role='Python Developer', company='Example Co', healthcare=True
+2026-12-16 23:42:46,944 INFO src.CoverLetterTemplateFiller - Saved filled cover letter: C:\Users\jams_\AppData\Local\Temp\tmpzy144pps\filled.docx
